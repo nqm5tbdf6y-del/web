@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glow Beauty</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#fff7f5;
+      color:#5e4a4a;
+    }
+
+    header{
+      background:linear-gradient(135deg,#ffc7bd,#ffd8d2,#ffd2e1);
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:bold;
+      color:#ffffff;
+    }
+
+    nav a{
+      text-decoration:none;
+      margin:0 12px;
+      color:white;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffeff4;
+    }
+
+    .hero{
+      min-height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:40px 8%;
+      flex-wrap:wrap;
+      gap:30px;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      color:#ff8fa8;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      font-size:20px;
+      line-height:1.8;
+      margin-bottom:25px;
+      color:#7c6666;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#ff9fb2;
+      color:white;
+      padding:14px 35px;
+      border-radius:40px;
+      text-decoration:none;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ff7f9c;
+      transform:scale(1.05);
+    }
+
+    .hero img{
+      width:420px;
+      max-width:100%;
+      border-radius:25px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .products{
+      padding:80px 8%;
+      text-align:center;
+    }
+
+    .section-title{
+      font-size:40px;
+      margin-bottom:50px;
+      color:#ff90a8;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:25px;
+      box-shadow:0 8px 18px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card img{
+      width:100%;
+      border-radius:20px;
+      margin-bottom:15px;
+    }
+
+    .card h3{
+      color:#ff8ca4;
+      margin-bottom:10px;
+    }
+
+    .card p{
+      color:#7c6666;
+      margin-bottom:15px;
+      line-height:1.6;
+    }
+
+    .price{
+      color:#ff6b8d;
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    .about{
+      background:#ffe9e4;
+      padding:80px 8%;
+      text-align:center;
+    }
+
+    .about p{
+      max-width:800px;
+      margin:auto;
+      line-height:2;
+      font-size:20px;
+      color:#6f5d5d;
+    }
+
+    footer{
+      background:#ffb8c6;
+      padding:25px;
+      text-align:center;
+      color:white;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:42px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Glow Beauty</div>
+
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#">المنتجات</a>
+      <a href="#">من نحن</a>
+      <a href="#">تواصل</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>بشرة ناعمة ومشرقة ✨</h1>
+
+      <p>
+        اكتشفي أفضل منتجات السكين كير الطبيعية
+        لبشرة صحية، نضرة، وملمس حريري طول اليوم.
+      </p>
+
+      <a href="#" class="btn">تسوقي الآن</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200&auto=format&fit=crop" alt="Skincare">
+
+  </section>
+
+  <section class="products">
+
+    <h2 class="section-title">منتجاتنا 💖</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1556228578-ddf3d6c6c3d6?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>كريم الترطيب</h3>
+
+        <p>
+          ترطيب عميق للبشرة مع مكونات طبيعية تمنحك نعومة مذهلة.
+        </p>
+
+        <div class="price">250 جنيه</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>سيروم فيتامين C</h3>
+
+        <p>
+          يمنح البشرة إشراقة طبيعية ويقلل آثار الحبوب والتصبغات.
+        </p>
+
+        <div class="price">320 جنيه</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>غسول البشرة</h3>
+
+        <p>
+          تنظيف لطيف وعميق يحافظ على نضارة البشرة وانتعاشها.
+        </p>
+
+        <div class="price">180 جنيه</div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+
+    <h2 class="section-title">ليه تختارينا؟ 🌸</h2>
+
+    <p>
+      لأننا بنهتم بجمالك الطبيعي ونوفر منتجات سكين كير
+      بجودة عالية ومكونات آمنة تناسب كل أنواع البشرة،
+      مع تصميم أنثوي هادي وألوان خوخي وبينك مريحة للعين.
+    </p>
+
+  </section>
+
+  <footer>
+    © 2026 Glow Beauty - All Rights Reserved
+  </footer>
+
+</body>
+</html>
